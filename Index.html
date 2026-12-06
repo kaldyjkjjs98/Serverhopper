@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roblox Server Hopper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="brand">
+        <div class="roblox-logo">
+          <div class="roblox-hole"></div>
+        </div>
+        <span class="brand-title">ROBLOX <span class="text-muted">HOPPER</span></span>
+      </div>
+      <div class="status-badge">
+        <span class="dot"></span>
+        <span>Ready to Join</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Control Bar -->
+    <section class="search-section">
+      <h1 class="page-title">Server Hopper</h1>
+      <p class="page-subtitle">Masukkan Place ID game untuk mulai mencari server atau gunakan Auto Hop.</p>
+      
+      <div class="search-bar">
+        <input type="text" class="search-input" id="placeIdInput" placeholder="Place ID (contoh: 2753915549)">
+        <button class="btn-primary" id="btnSearch">Cari Server</button>
+        <!-- Tombol Auto Hop Otomatis -->
+        <button class="btn-auto-hop" id="btnAutoHop">⚡ Auto Hop (Sepi)</button>
+      </div>
+    </section>
+
+    <!-- Game Info Banner -->
+    <section class="game-banner">
+      <div class="game-thumb">
+        <!-- Ikon SVG rapi pengganti tulisan "ICON" -->
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary); opacity: 0.6;">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+          <circle cx="8.5" cy="8.5" r="1.5"></circle>
+          <polyline points="21 15 16 10 5 21"></polyline>
+        </svg>
+      </div>
+      <div class="game-meta">
+        <h2 class="game-title" id="gameTitleText">Nama Game</h2>
+        <div class="game-stats">
+          <span>Place ID: <strong id="placeIdText">0000000000</strong></span>
+          <span>•</span>
+          <span>Status: <strong style="color: #22c55e;">Online</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Pills -->
+    <section class="filter-bar">
+      <div class="pills-group">
+        <button class="pill active" data-filter="all">Semua Server</button>
+        <button class="pill" data-filter="empty">Sepi Pemain</button>
+        <button class="pill" data-filter="full">Server Penuh</button>
+        <button class="pill" data-filter="ping">Ping Terbaik</button>
+      </div>
+      <button class="btn-refresh" id="btnRefresh">↻ Refresh</button>
+    </section>
+
+    <!-- Server Grid (Awalnya kosong bersih, diisi otomatis lewat JavaScript) -->
+    <section class="server-grid" id="serverGrid">
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Roblox Server Hopper UI Template • Dilengkapi Fitur Auto Hop</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
